@@ -2175,3 +2175,6 @@ details > p {
 .audience-note p { margin: 0 0 10px; font-size: 9px; letter-spacing: .18em; color: #68765b; }
 .audience-note span { display: block; font-size: 13px; line-height: 1.8; color: #536148; }
 @media(max-width:760px) { .audience-note { padding-top: 24px; } .audience-note span { font-size: 12px; } }
+.owner-card { margin: 8px 0 26px; max-width: 380px; }
+.owner-card img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.owner-card figcaption { margin-top: 10px; font-size: 11px; line-height: 1.5; color: #6b735f; }

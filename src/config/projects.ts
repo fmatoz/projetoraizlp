@@ -8,8 +8,8 @@ export const projects: Project[] = [
     "summary": "Do balcão à fachada, a madeira dá continuidade aos ambientes e aos detalhes do espaço.",
     "stages": [
       {
-        "title": "Montagem no local",
-        "description": "O balcão ganha forma no ambiente, antes dos detalhes finais.",
+        "title": "Produção e montagem",
+        "description": "Os móveis ganham forma na marcenaria e o balcão é montado no ambiente.",
         "photos": [
           {
             "src": "/images/projects/casaria-1-03.webp",
@@ -24,6 +24,20 @@ export const projects: Project[] = [
             "caption": "Balcão durante a montagem no interior",
             "width": 1400,
             "height": 1050
+          },
+          {
+            "src": "/images/projects/casaria-1-20.webp",
+            "alt": "Bancos em madeira maciça no pátio da marcenaria — Casaria Café",
+            "caption": "Bancos em madeira maciça no pátio da marcenaria",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/casaria-1-21.webp",
+            "alt": "Estrutura dos bancos antes do estofado — Casaria Café",
+            "caption": "Estrutura dos bancos antes do estofado",
+            "width": 1200,
+            "height": 1600
           }
         ]
       },
@@ -90,8 +104,8 @@ export const projects: Project[] = [
     "summary": "Da leitura do projeto à montagem dos móveis, acompanhe a transformação da madeira no espaço finalizado.",
     "stages": [
       {
-        "title": "Fabricação e preparação",
-        "description": "Desenhos, peças e estruturas em madeira durante a execução.",
+        "title": "Da planta ao móvel",
+        "description": "O desenho técnico ao lado da peça executada: cadeira, banco e mesa.",
         "photos": [
           {
             "src": "/images/projects/levena-1-21.webp",
@@ -101,16 +115,85 @@ export const projects: Project[] = [
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-1-34.webp",
-            "alt": "Peças e estrutura do banco durante a montagem — Levena",
-            "caption": "Peças e estrutura do banco durante a montagem",
+            "src": "/images/projects/levena-planta-geral.webp",
+            "alt": "Planta geral do ambiente — Levena",
+            "caption": "Planta geral do ambiente",
+            "width": 1600,
+            "height": 1200
+          },
+          {
+            "src": "/images/projects/levena-planta-cadeira.webp",
+            "alt": "Planta da cadeira — Levena",
+            "caption": "Planta da cadeira",
+            "width": 1600,
+            "height": 1200
+          },
+          {
+            "src": "/images/projects/levena-cadeira.webp",
+            "alt": "Cadeira executada, com encosto em aço — Levena",
+            "caption": "Cadeira executada, com encosto em aço",
             "width": 1200,
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-1-25.webp",
-            "alt": "Trabalho de montagem da estrutura de madeira — Levena",
-            "caption": "Trabalho de montagem da estrutura de madeira",
+            "src": "/images/projects/levena-planta-banco.webp",
+            "alt": "Planta do banco — Levena",
+            "caption": "Planta do banco",
+            "width": 1600,
+            "height": 1200
+          },
+          {
+            "src": "/images/projects/levena-3-40.webp",
+            "alt": "Banco estofado e mesa no espaço finalizado — Levena",
+            "caption": "Banco estofado e mesa no espaço finalizado",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/levena-planta-mesa.webp",
+            "alt": "Planta da mesa — Levena",
+            "caption": "Planta da mesa",
+            "width": 1600,
+            "height": 1200
+          },
+          {
+            "src": "/images/projects/levena-mesa.webp",
+            "alt": "Mesa e bancos executados — Levena",
+            "caption": "Mesa e bancos executados",
+            "width": 1200,
+            "height": 1600
+          }
+        ]
+      },
+      {
+        "title": "Fabricação",
+        "description": "Encostos em chapa de aço e estofados preparados para receber a estrutura de madeira.",
+        "photos": [
+          {
+            "src": "/images/projects/levena-encosto-1.webp",
+            "alt": "Chapa de aço do encosto — Levena",
+            "caption": "Chapa de aço do encosto",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/levena-encosto-2.webp",
+            "alt": "Dobra da chapa do encosto — Levena",
+            "caption": "Dobra da chapa do encosto",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/levena-encosto-3.webp",
+            "alt": "Conferência da peça dobrada — Levena",
+            "caption": "Conferência da peça dobrada",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/levena-estofado.webp",
+            "alt": "Preparação dos estofados — Levena",
+            "caption": "Preparação dos estofados",
             "width": 1200,
             "height": 1600
           }
@@ -128,16 +211,16 @@ export const projects: Project[] = [
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-2-36.webp",
-            "alt": "Equipe ajustando a instalação do banco — Levena",
-            "caption": "Equipe ajustando a instalação do banco",
+            "src": "/images/projects/levena-2-07.webp",
+            "alt": "Peças de madeira preparadas para montagem no ambiente — Levena",
+            "caption": "Peças de madeira preparadas para montagem no ambiente",
             "width": 1200,
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-2-07.webp",
-            "alt": "Peças de madeira preparadas para montagem no ambiente — Levena",
-            "caption": "Peças de madeira preparadas para montagem no ambiente",
+            "src": "/images/projects/levena-interior-montagem.webp",
+            "alt": "Balcões posicionados no ambiente em montagem — Levena",
+            "caption": "Balcões posicionados no ambiente em montagem",
             "width": 1200,
             "height": 1600
           }
@@ -162,16 +245,16 @@ export const projects: Project[] = [
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-3-40.webp",
-            "alt": "Banco estofado e mesa no espaço finalizado — Levena",
-            "caption": "Banco estofado e mesa no espaço finalizado",
+            "src": "/images/projects/levena-3-44.webp",
+            "alt": "Mobiliário no ambiente finalizado — Levena",
+            "caption": "Mobiliário no ambiente finalizado",
             "width": 1200,
             "height": 1600
           },
           {
-            "src": "/images/projects/levena-3-44.webp",
-            "alt": "Mobiliário no ambiente finalizado — Levena",
-            "caption": "Mobiliário no ambiente finalizado",
+            "src": "/images/projects/levena-detalhe-parede.webp",
+            "alt": "Estante de madeira e quadros no ambiente finalizado — Levena",
+            "caption": "Estante de madeira e quadros no ambiente finalizado",
             "width": 1200,
             "height": 1600
           }
@@ -218,25 +301,46 @@ export const projects: Project[] = [
         "description": "Estruturas, tampos e bancos preparados na marcenaria para a renovação do espaço.",
         "photos": [
           {
-            "src": "/images/projects/plow-2-29.webp",
-            "alt": "Peças e estruturas de madeira durante a preparação — Pibus Hamburguer",
-            "caption": "Peças e estruturas de madeira durante a preparação",
+            "src": "/images/projects/plow-2-40.webp",
+            "alt": "Bancos e tampos em produção na marcenaria — Pibus Hamburguer",
+            "caption": "Bancos e tampos em produção na marcenaria",
             "width": 1200,
             "height": 1600
           },
           {
-            "src": "/images/projects/plow-2-28.webp",
-            "alt": "Estruturas de bancos em montagem na marcenaria — Pibus Hamburguer",
-            "caption": "Estruturas de bancos em montagem na marcenaria",
-            "width": 1200,
-            "height": 1600
+            "src": "/images/projects/plow-2-41.webp",
+            "alt": "Base de banco montada — Pibus Hamburguer",
+            "caption": "Base de banco montada",
+            "width": 720,
+            "height": 960
           },
           {
-            "src": "/images/projects/plow-2-27.webp",
-            "alt": "Banco com assento durante a preparação — Pibus Hamburguer",
-            "caption": "Banco com assento durante a preparação",
-            "width": 1200,
-            "height": 1600
+            "src": "/images/projects/plow-2-42.webp",
+            "alt": "Base de banco durante o acabamento — Pibus Hamburguer",
+            "caption": "Base de banco durante o acabamento",
+            "width": 720,
+            "height": 960
+          },
+          {
+            "src": "/images/projects/plow-2-43.webp",
+            "alt": "Bases dos bancos na marcenaria — Pibus Hamburguer",
+            "caption": "Bases dos bancos na marcenaria",
+            "width": 720,
+            "height": 960
+          },
+          {
+            "src": "/images/projects/plow-2-44.webp",
+            "alt": "Montagem de estrutura em madeira — Pibus Hamburguer",
+            "caption": "Montagem de estrutura em madeira",
+            "width": 720,
+            "height": 1280
+          },
+          {
+            "src": "/images/projects/plow-2-45.webp",
+            "alt": "Tampo de madeira com acabamento — Pibus Hamburguer",
+            "caption": "Tampo de madeira com acabamento",
+            "width": 720,
+            "height": 1280
           },
           {
             "src": "/images/projects/plow-2-31.webp",
@@ -244,13 +348,13 @@ export const projects: Project[] = [
             "caption": "Tampo de madeira com acabamento em preparação",
             "width": 899,
             "height": 1599
-          }
-        ],
-        "videos": [
+          },
           {
-            "src": "/videos/projects/plow-preparacao.mp4",
-            "caption": "Preparação de um banco na marcenaria",
-            "poster": "/images/projects/plow-2-27.webp"
+            "src": "/images/projects/plow-2-46.webp",
+            "alt": "Madeira maciça selecionada para as peças — Pibus Hamburguer",
+            "caption": "Madeira maciça selecionada para as peças",
+            "width": 720,
+            "height": 1280
           }
         ]
       },
@@ -299,6 +403,27 @@ export const projects: Project[] = [
         "title": "Evolução do retrofit",
         "description": "Os novos elementos já começam a transformar o ambiente. O projeto segue em andamento.",
         "photos": [
+          {
+            "src": "/images/projects/plow-4-30.webp",
+            "alt": "Novos bancos e mesas no salão — Pibus Hamburguer",
+            "caption": "Novos bancos e mesas no salão",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/plow-4-31.webp",
+            "alt": "Mesa, bancos e revestimento de madeira — Pibus Hamburguer",
+            "caption": "Mesa, bancos e revestimento de madeira",
+            "width": 1200,
+            "height": 1600
+          },
+          {
+            "src": "/images/projects/plow-4-32.webp",
+            "alt": "Vista do salão com os novos móveis — Pibus Hamburguer",
+            "caption": "Vista do salão com os novos móveis",
+            "width": 1200,
+            "height": 1600
+          },
           {
             "src": "/images/projects/plow-4-20.webp",
             "alt": "Novos tampos e bancos no ambiente durante o retrofit — Pibus Hamburguer",
